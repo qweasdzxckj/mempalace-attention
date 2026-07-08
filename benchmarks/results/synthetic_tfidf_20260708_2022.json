@@ -1,0 +1,771 @@
+{
+  "raw": {
+    "avg_recall": 0.34210526315789475,
+    "per_category": {
+      "direct_recall": 0.6666666666666666,
+      "preference": 0.0,
+      "implicit_connection": 0.42857142857142855,
+      "cross_speaker": 0.75,
+      "temporal_chain": 0.0
+    },
+    "per_category_detail": {
+      "direct_recall": {
+        "recall": 0.6666666666666666,
+        "perfect": 2,
+        "zero": 1,
+        "count": 3
+      },
+      "preference": {
+        "recall": 0.0,
+        "perfect": 0,
+        "zero": 5,
+        "count": 5
+      },
+      "implicit_connection": {
+        "recall": 0.42857142857142855,
+        "perfect": 0,
+        "zero": 1,
+        "count": 7
+      },
+      "cross_speaker": {
+        "recall": 0.75,
+        "perfect": 1,
+        "zero": 0,
+        "count": 2
+      },
+      "temporal_chain": {
+        "recall": 0.0,
+        "perfect": 0,
+        "zero": 2,
+        "count": 2
+      }
+    },
+    "details": [
+      {
+        "category": "direct_recall",
+        "question": "Where did the user get their PhD and what was it in?",
+        "recall": 1.0,
+        "corpus_size": 36,
+        "found_evidence": [
+          "i graduated from mit in 2019 with a phd in machine learning."
+        ],
+        "missed": []
+      },
+      {
+        "category": "direct_recall",
+        "question": "How old is the user's daughter and what grade is she in?",
+        "recall": 1.0,
+        "corpus_size": 36,
+        "found_evidence": [
+          "my daughter elena is 6 years old and she's in first grade."
+        ],
+        "missed": []
+      },
+      {
+        "category": "direct_recall",
+        "question": "What is the user's job and where do they work?",
+        "recall": 0.0,
+        "corpus_size": 36,
+        "found_evidence": [],
+        "missed": [
+          "i work as a senior product manager at stripe."
+        ]
+      },
+      {
+        "category": "preference",
+        "question": "What restaurants would suit the user's taste in Portland?",
+        "recall": 0.0,
+        "corpus_size": 48,
+        "found_evidence": [],
+        "missed": [
+          "i absolutely love spicy food. thai and sichuan are my favorites."
+        ]
+      },
+      {
+        "category": "preference",
+        "question": "What type of birthday party would be best for this user?",
+        "recall": 0.0,
+        "corpus_size": 48,
+        "found_evidence": [],
+        "missed": [
+          "i'm an introvert. large social gatherings drain me completely.",
+          "i prefer small groups of 2-3 close friends at most."
+        ]
+      },
+      {
+        "category": "preference",
+        "question": "How should the user travel to Washington DC?",
+        "recall": 0.0,
+        "corpus_size": 48,
+        "found_evidence": [],
+        "missed": [
+          "i get really bad motion sickness in cars and on boats.",
+          "i always prefer trains when possible. so smooth and comfortable."
+        ]
+      },
+      {
+        "category": "preference",
+        "question": "What should the user order at the team drinks outing?",
+        "recall": 0.0,
+        "corpus_size": 48,
+        "found_evidence": [],
+        "missed": [
+          "i'm really sensitive to caffeine. even green tea keeps me awake.",
+          "i stick to herbal teas and decaf only."
+        ]
+      },
+      {
+        "category": "preference",
+        "question": "What movie should the user pick for Friday movie night?",
+        "recall": 0.0,
+        "corpus_size": 48,
+        "found_evidence": [],
+        "missed": [
+          "i love sci-fi and documentaries though. interstellar is my all-time favorite.",
+          "i hate horror movies. they literally give me nightmares."
+        ]
+      },
+      {
+        "category": "implicit_connection",
+        "question": "Why would the user be qualified to lead the East Asian expansion?",
+        "recall": 0.5,
+        "corpus_size": 50,
+        "found_evidence": [
+          "management needs someone to lead the effort in east asia."
+        ],
+        "missed": [
+          "i speak fluent japanese. lived in tokyo for 3 years."
+        ]
+      },
+      {
+        "category": "implicit_connection",
+        "question": "What safety concern should the user consider when choosing an ice cream shop for",
+        "recall": 0.5,
+        "corpus_size": 50,
+        "found_evidence": [
+          "she wants to go to an ice cream parlor with her friends."
+        ],
+        "missed": [
+          "i have severe peanut allergy. i always carry an epipen."
+        ]
+      },
+      {
+        "category": "implicit_connection",
+        "question": "Why is the user uniquely qualified to lead design for the mobile app?",
+        "recall": 0.5,
+        "corpus_size": 50,
+        "found_evidence": [
+          "we're looking for someone to lead the design and ux work."
+        ],
+        "missed": [
+          "i have a really strong eye for visual composition and design."
+        ]
+      },
+      {
+        "category": "implicit_connection",
+        "question": "What adventure activities in Costa Rica would be safe given the user's health?",
+        "recall": 0.5,
+        "corpus_size": 50,
+        "found_evidence": [
+          "we want to do adventure activities, not just relax on beaches."
+        ],
+        "missed": [
+          "i have chronic back pain. doctor recommended swimming and yoga."
+        ]
+      },
+      {
+        "category": "implicit_connection",
+        "question": "What unique skills could the user offer as a youth volunteer?",
+        "recall": 0.5,
+        "corpus_size": 48,
+        "found_evidence": [
+          "something where i can share my personal skills and talents."
+        ],
+        "missed": [
+          "i played guitar for 15 years. fingerstyle acoustic mostly."
+        ]
+      },
+      {
+        "category": "implicit_connection",
+        "question": "What professional expertise could help the user with their garden water challeng",
+        "recall": 0.0,
+        "corpus_size": 50,
+        "found_evidence": [],
+        "missed": [
+          "my thesis at berkeley was on urban water conservation strategies.",
+          "i need to be really smart about irrigation and water usage."
+        ]
+      },
+      {
+        "category": "implicit_connection",
+        "question": "How can the user uniquely help with their child's China project?",
+        "recall": 0.5,
+        "corpus_size": 50,
+        "found_evidence": [
+          "they need to do a presentation with authentic cultural insights."
+        ],
+        "missed": [
+          "i speak fluent mandarin. my mother is from shanghai."
+        ]
+      },
+      {
+        "category": "cross_speaker",
+        "question": "What investment approach did the user decide to follow?",
+        "recall": 0.5,
+        "corpus_size": 46,
+        "found_evidence": [
+          "for beginners, the 80-20 approach works well: 80 percent in broad index funds li"
+        ],
+        "missed": [
+          "the 80-20 split sounds perfect for me actually."
+        ]
+      },
+      {
+        "category": "cross_speaker",
+        "question": "What frontend framework was chosen and why?",
+        "recall": 1.0,
+        "corpus_size": 45,
+        "found_evidence": [
+          "with a 3-month deadline and new-to-framework team, vue is the pragmatic choice.",
+          "our devs know javascript but neither framework."
+        ],
+        "missed": []
+      },
+      {
+        "category": "temporal_chain",
+        "question": "What is the user anxious about regarding their promotion?",
+        "recall": 0.0,
+        "corpus_size": 50,
+        "found_evidence": [],
+        "missed": [
+          "new role starts in january. i'll manage a team of 5.",
+          "yes, and honestly i'm quite nervous about leading people."
+        ]
+      },
+      {
+        "category": "temporal_chain",
+        "question": "What went wrong with the user's marathon training and what did they change?",
+        "recall": 0.0,
+        "corpus_size": 50,
+        "found_evidence": [],
+        "missed": [
+          "pulled my hamstring in week 3 of training. took a week off.",
+          "physio said i increased mileage too fast."
+        ]
+      }
+    ]
+  },
+  "ablation": {
+    "avg_recall": 0.34210526315789475,
+    "per_category": {
+      "direct_recall": 0.6666666666666666,
+      "preference": 0.0,
+      "implicit_connection": 0.42857142857142855,
+      "cross_speaker": 0.75,
+      "temporal_chain": 0.0
+    },
+    "per_category_detail": {
+      "direct_recall": {
+        "recall": 0.6666666666666666,
+        "perfect": 2,
+        "zero": 1,
+        "count": 3
+      },
+      "preference": {
+        "recall": 0.0,
+        "perfect": 0,
+        "zero": 5,
+        "count": 5
+      },
+      "implicit_connection": {
+        "recall": 0.42857142857142855,
+        "perfect": 0,
+        "zero": 1,
+        "count": 7
+      },
+      "cross_speaker": {
+        "recall": 0.75,
+        "perfect": 1,
+        "zero": 0,
+        "count": 2
+      },
+      "temporal_chain": {
+        "recall": 0.0,
+        "perfect": 0,
+        "zero": 2,
+        "count": 2
+      }
+    },
+    "details": [
+      {
+        "category": "direct_recall",
+        "question": "Where did the user get their PhD and what was it in?",
+        "recall": 1.0,
+        "corpus_size": 36,
+        "found_evidence": [
+          "i graduated from mit in 2019 with a phd in machine learning."
+        ],
+        "missed": []
+      },
+      {
+        "category": "direct_recall",
+        "question": "How old is the user's daughter and what grade is she in?",
+        "recall": 1.0,
+        "corpus_size": 36,
+        "found_evidence": [
+          "my daughter elena is 6 years old and she's in first grade."
+        ],
+        "missed": []
+      },
+      {
+        "category": "direct_recall",
+        "question": "What is the user's job and where do they work?",
+        "recall": 0.0,
+        "corpus_size": 36,
+        "found_evidence": [],
+        "missed": [
+          "i work as a senior product manager at stripe."
+        ]
+      },
+      {
+        "category": "preference",
+        "question": "What restaurants would suit the user's taste in Portland?",
+        "recall": 0.0,
+        "corpus_size": 48,
+        "found_evidence": [],
+        "missed": [
+          "i absolutely love spicy food. thai and sichuan are my favorites."
+        ]
+      },
+      {
+        "category": "preference",
+        "question": "What type of birthday party would be best for this user?",
+        "recall": 0.0,
+        "corpus_size": 48,
+        "found_evidence": [],
+        "missed": [
+          "i'm an introvert. large social gatherings drain me completely.",
+          "i prefer small groups of 2-3 close friends at most."
+        ]
+      },
+      {
+        "category": "preference",
+        "question": "How should the user travel to Washington DC?",
+        "recall": 0.0,
+        "corpus_size": 48,
+        "found_evidence": [],
+        "missed": [
+          "i get really bad motion sickness in cars and on boats.",
+          "i always prefer trains when possible. so smooth and comfortable."
+        ]
+      },
+      {
+        "category": "preference",
+        "question": "What should the user order at the team drinks outing?",
+        "recall": 0.0,
+        "corpus_size": 48,
+        "found_evidence": [],
+        "missed": [
+          "i'm really sensitive to caffeine. even green tea keeps me awake.",
+          "i stick to herbal teas and decaf only."
+        ]
+      },
+      {
+        "category": "preference",
+        "question": "What movie should the user pick for Friday movie night?",
+        "recall": 0.0,
+        "corpus_size": 48,
+        "found_evidence": [],
+        "missed": [
+          "i love sci-fi and documentaries though. interstellar is my all-time favorite.",
+          "i hate horror movies. they literally give me nightmares."
+        ]
+      },
+      {
+        "category": "implicit_connection",
+        "question": "Why would the user be qualified to lead the East Asian expansion?",
+        "recall": 0.5,
+        "corpus_size": 50,
+        "found_evidence": [
+          "management needs someone to lead the effort in east asia."
+        ],
+        "missed": [
+          "i speak fluent japanese. lived in tokyo for 3 years."
+        ]
+      },
+      {
+        "category": "implicit_connection",
+        "question": "What safety concern should the user consider when choosing an ice cream shop for",
+        "recall": 0.5,
+        "corpus_size": 50,
+        "found_evidence": [
+          "she wants to go to an ice cream parlor with her friends."
+        ],
+        "missed": [
+          "i have severe peanut allergy. i always carry an epipen."
+        ]
+      },
+      {
+        "category": "implicit_connection",
+        "question": "Why is the user uniquely qualified to lead design for the mobile app?",
+        "recall": 0.5,
+        "corpus_size": 50,
+        "found_evidence": [
+          "we're looking for someone to lead the design and ux work."
+        ],
+        "missed": [
+          "i have a really strong eye for visual composition and design."
+        ]
+      },
+      {
+        "category": "implicit_connection",
+        "question": "What adventure activities in Costa Rica would be safe given the user's health?",
+        "recall": 0.5,
+        "corpus_size": 50,
+        "found_evidence": [
+          "we want to do adventure activities, not just relax on beaches."
+        ],
+        "missed": [
+          "i have chronic back pain. doctor recommended swimming and yoga."
+        ]
+      },
+      {
+        "category": "implicit_connection",
+        "question": "What unique skills could the user offer as a youth volunteer?",
+        "recall": 0.5,
+        "corpus_size": 48,
+        "found_evidence": [
+          "something where i can share my personal skills and talents."
+        ],
+        "missed": [
+          "i played guitar for 15 years. fingerstyle acoustic mostly."
+        ]
+      },
+      {
+        "category": "implicit_connection",
+        "question": "What professional expertise could help the user with their garden water challeng",
+        "recall": 0.0,
+        "corpus_size": 50,
+        "found_evidence": [],
+        "missed": [
+          "my thesis at berkeley was on urban water conservation strategies.",
+          "i need to be really smart about irrigation and water usage."
+        ]
+      },
+      {
+        "category": "implicit_connection",
+        "question": "How can the user uniquely help with their child's China project?",
+        "recall": 0.5,
+        "corpus_size": 50,
+        "found_evidence": [
+          "they need to do a presentation with authentic cultural insights."
+        ],
+        "missed": [
+          "i speak fluent mandarin. my mother is from shanghai."
+        ]
+      },
+      {
+        "category": "cross_speaker",
+        "question": "What investment approach did the user decide to follow?",
+        "recall": 0.5,
+        "corpus_size": 46,
+        "found_evidence": [
+          "for beginners, the 80-20 approach works well: 80 percent in broad index funds li"
+        ],
+        "missed": [
+          "the 80-20 split sounds perfect for me actually."
+        ]
+      },
+      {
+        "category": "cross_speaker",
+        "question": "What frontend framework was chosen and why?",
+        "recall": 1.0,
+        "corpus_size": 45,
+        "found_evidence": [
+          "with a 3-month deadline and new-to-framework team, vue is the pragmatic choice.",
+          "our devs know javascript but neither framework."
+        ],
+        "missed": []
+      },
+      {
+        "category": "temporal_chain",
+        "question": "What is the user anxious about regarding their promotion?",
+        "recall": 0.0,
+        "corpus_size": 50,
+        "found_evidence": [],
+        "missed": [
+          "new role starts in january. i'll manage a team of 5.",
+          "yes, and honestly i'm quite nervous about leading people."
+        ]
+      },
+      {
+        "category": "temporal_chain",
+        "question": "What went wrong with the user's marathon training and what did they change?",
+        "recall": 0.0,
+        "corpus_size": 50,
+        "found_evidence": [],
+        "missed": [
+          "pulled my hamstring in week 3 of training. took a week off.",
+          "physio said i increased mileage too fast."
+        ]
+      }
+    ]
+  },
+  "spreading": {
+    "avg_recall": 0.5263157894736842,
+    "per_category": {
+      "direct_recall": 0.6666666666666666,
+      "preference": 0.6,
+      "implicit_connection": 0.5,
+      "cross_speaker": 0.75,
+      "temporal_chain": 0.0
+    },
+    "per_category_detail": {
+      "direct_recall": {
+        "recall": 0.6666666666666666,
+        "perfect": 2,
+        "zero": 1,
+        "count": 3
+      },
+      "preference": {
+        "recall": 0.6,
+        "perfect": 2,
+        "zero": 1,
+        "count": 5
+      },
+      "implicit_connection": {
+        "recall": 0.5,
+        "perfect": 1,
+        "zero": 1,
+        "count": 7
+      },
+      "cross_speaker": {
+        "recall": 0.75,
+        "perfect": 1,
+        "zero": 0,
+        "count": 2
+      },
+      "temporal_chain": {
+        "recall": 0.0,
+        "perfect": 0,
+        "zero": 2,
+        "count": 2
+      }
+    },
+    "details": [
+      {
+        "category": "direct_recall",
+        "question": "Where did the user get their PhD and what was it in?",
+        "recall": 1.0,
+        "corpus_size": 36,
+        "found_evidence": [
+          "i graduated from mit in 2019 with a phd in machine learning."
+        ],
+        "missed": []
+      },
+      {
+        "category": "direct_recall",
+        "question": "How old is the user's daughter and what grade is she in?",
+        "recall": 1.0,
+        "corpus_size": 36,
+        "found_evidence": [
+          "my daughter elena is 6 years old and she's in first grade."
+        ],
+        "missed": []
+      },
+      {
+        "category": "direct_recall",
+        "question": "What is the user's job and where do they work?",
+        "recall": 0.0,
+        "corpus_size": 36,
+        "found_evidence": [],
+        "missed": [
+          "i work as a senior product manager at stripe."
+        ]
+      },
+      {
+        "category": "preference",
+        "question": "What restaurants would suit the user's taste in Portland?",
+        "recall": 1.0,
+        "corpus_size": 48,
+        "found_evidence": [
+          "i absolutely love spicy food. thai and sichuan are my favorites."
+        ],
+        "missed": []
+      },
+      {
+        "category": "preference",
+        "question": "What type of birthday party would be best for this user?",
+        "recall": 0.5,
+        "corpus_size": 48,
+        "found_evidence": [
+          "i prefer small groups of 2-3 close friends at most."
+        ],
+        "missed": [
+          "i'm an introvert. large social gatherings drain me completely."
+        ]
+      },
+      {
+        "category": "preference",
+        "question": "How should the user travel to Washington DC?",
+        "recall": 0.5,
+        "corpus_size": 48,
+        "found_evidence": [
+          "i always prefer trains when possible. so smooth and comfortable."
+        ],
+        "missed": [
+          "i get really bad motion sickness in cars and on boats."
+        ]
+      },
+      {
+        "category": "preference",
+        "question": "What should the user order at the team drinks outing?",
+        "recall": 0.0,
+        "corpus_size": 48,
+        "found_evidence": [],
+        "missed": [
+          "i'm really sensitive to caffeine. even green tea keeps me awake.",
+          "i stick to herbal teas and decaf only."
+        ]
+      },
+      {
+        "category": "preference",
+        "question": "What movie should the user pick for Friday movie night?",
+        "recall": 1.0,
+        "corpus_size": 48,
+        "found_evidence": [
+          "i love sci-fi and documentaries though. interstellar is my all-time favorite.",
+          "i hate horror movies. they literally give me nightmares."
+        ],
+        "missed": []
+      },
+      {
+        "category": "implicit_connection",
+        "question": "Why would the user be qualified to lead the East Asian expansion?",
+        "recall": 0.5,
+        "corpus_size": 50,
+        "found_evidence": [
+          "management needs someone to lead the effort in east asia."
+        ],
+        "missed": [
+          "i speak fluent japanese. lived in tokyo for 3 years."
+        ]
+      },
+      {
+        "category": "implicit_connection",
+        "question": "What safety concern should the user consider when choosing an ice cream shop for",
+        "recall": 1.0,
+        "corpus_size": 50,
+        "found_evidence": [
+          "i have severe peanut allergy. i always carry an epipen.",
+          "she wants to go to an ice cream parlor with her friends."
+        ],
+        "missed": []
+      },
+      {
+        "category": "implicit_connection",
+        "question": "Why is the user uniquely qualified to lead design for the mobile app?",
+        "recall": 0.5,
+        "corpus_size": 50,
+        "found_evidence": [
+          "we're looking for someone to lead the design and ux work."
+        ],
+        "missed": [
+          "i have a really strong eye for visual composition and design."
+        ]
+      },
+      {
+        "category": "implicit_connection",
+        "question": "What adventure activities in Costa Rica would be safe given the user's health?",
+        "recall": 0.5,
+        "corpus_size": 50,
+        "found_evidence": [
+          "we want to do adventure activities, not just relax on beaches."
+        ],
+        "missed": [
+          "i have chronic back pain. doctor recommended swimming and yoga."
+        ]
+      },
+      {
+        "category": "implicit_connection",
+        "question": "What unique skills could the user offer as a youth volunteer?",
+        "recall": 0.5,
+        "corpus_size": 48,
+        "found_evidence": [
+          "something where i can share my personal skills and talents."
+        ],
+        "missed": [
+          "i played guitar for 15 years. fingerstyle acoustic mostly."
+        ]
+      },
+      {
+        "category": "implicit_connection",
+        "question": "What professional expertise could help the user with their garden water challeng",
+        "recall": 0.0,
+        "corpus_size": 50,
+        "found_evidence": [],
+        "missed": [
+          "my thesis at berkeley was on urban water conservation strategies.",
+          "i need to be really smart about irrigation and water usage."
+        ]
+      },
+      {
+        "category": "implicit_connection",
+        "question": "How can the user uniquely help with their child's China project?",
+        "recall": 0.5,
+        "corpus_size": 50,
+        "found_evidence": [
+          "they need to do a presentation with authentic cultural insights."
+        ],
+        "missed": [
+          "i speak fluent mandarin. my mother is from shanghai."
+        ]
+      },
+      {
+        "category": "cross_speaker",
+        "question": "What investment approach did the user decide to follow?",
+        "recall": 0.5,
+        "corpus_size": 46,
+        "found_evidence": [
+          "for beginners, the 80-20 approach works well: 80 percent in broad index funds li"
+        ],
+        "missed": [
+          "the 80-20 split sounds perfect for me actually."
+        ]
+      },
+      {
+        "category": "cross_speaker",
+        "question": "What frontend framework was chosen and why?",
+        "recall": 1.0,
+        "corpus_size": 45,
+        "found_evidence": [
+          "with a 3-month deadline and new-to-framework team, vue is the pragmatic choice.",
+          "our devs know javascript but neither framework."
+        ],
+        "missed": []
+      },
+      {
+        "category": "temporal_chain",
+        "question": "What is the user anxious about regarding their promotion?",
+        "recall": 0.0,
+        "corpus_size": 50,
+        "found_evidence": [],
+        "missed": [
+          "new role starts in january. i'll manage a team of 5.",
+          "yes, and honestly i'm quite nervous about leading people."
+        ]
+      },
+      {
+        "category": "temporal_chain",
+        "question": "What went wrong with the user's marathon training and what did they change?",
+        "recall": 0.0,
+        "corpus_size": 50,
+        "found_evidence": [],
+        "missed": [
+          "pulled my hamstring in week 3 of training. took a week off.",
+          "physio said i increased mileage too fast."
+        ]
+      }
+    ]
+  }
+}
